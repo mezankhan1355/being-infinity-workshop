@@ -6,4 +6,21 @@
     overflow: hidden;
     border-radius: 15px;
     width:fit-content;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 50px;
+}
+#card img{
+    width: 100%;
+}
+
+#card button{
+    padding: 5px;
+    width: 70%;
+    border-radius: 15px;
+    margin: 5px;
+}
+#card button:hover{
+    background-color: burlywood;
+    cursor: pointer;
 }
