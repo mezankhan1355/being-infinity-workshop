@@ -24,3 +24,22 @@
     background-color: burlywood;
     cursor: pointer;
 }
+
+body{
+    margin: 0;
+}
+
+#navbar{
+    border-style: solid;
+    text-align: center;
+    background-color: burlywood;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+a{
+    text-decoration: none;
+    color: black;
+    padding: 10px;
+}
+
