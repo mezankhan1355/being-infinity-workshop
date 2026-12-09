@@ -52,7 +52,26 @@ app.post("/api/users", function(req, res) {
     res.status(201).json(newUser);
 });
 
+function findIndex(id) {
+    for (let i = 0; i < users.length; i++) {
+        if (users[i].id === id) {
+            return i;
+        }
+    }
+    return -1;
+}
 
+app.get("/api/users/:id", function(req, res) {
+    const id = Number(req.params.id);
+    const index = findIndex(id);
+    if (index === -1) {
+        res.status(404).json({ message: "User not found" });
+    }
+    res.status(201).json({
+        message: "User Found",
+        user: users[index]
+    })
+});
 
 app.listen(port,function(){
     console.log("Server is running on http://localhost:"+port)
